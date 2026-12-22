@@ -1,0 +1,29 @@
+Seed 125 | GCC on Windows | g++ -fopenmp
+Part 2 before fixing found
+Run 1: colleague: suspicious = 6324299   WRONG
+Run 2: colleague: suspicious = 6236739   WRONG
+Run 3: colleague: suspicious = 6326373   WRONG
+Run 4: colleague: suspicious = 6349924   WRONG
+Run 5: colleague: suspicious = 6279926   WRONG
+
+schedule(static)
+  thread 0:   193 MB    6.1%
+  thread 1:   186 MB    5.9%
+  thread 2:   208 MB    6.6%
+  thread 3:  2564 MB   81.4%
+
+schedule(static, 1)
+  thread 0:   797 MB   25.3%
+  thread 1:   772 MB   24.5%
+  thread 2:   762 MB   24.2%
+  thread 3:   820 MB   26.0%
+
+schedule(dynamic)
+  thread 0:   967 MB   30.7%
+  thread 1:   801 MB   25.4%
+  thread 2:   632 MB   20.1%
+  thread 3:   751 MB   23.8%
+
+Compiler warnings: none
+  loop A: 0 wrong values
+  loop B: 749999 wrong values
